@@ -1,0 +1,26 @@
+{
+    "rickypogi": "12345678",
+    "mergullas": "rickypogi",
+    "12345": "12345",
+    "r": {
+        "password": "r",
+        "high_score": 850
+    },
+    "lloyd": {
+        "password": "12345",
+        "high_score": 0
+    },
+    "null": 10,
+    "ret": {
+        "password": "ret",
+        "high_score": 450
+    },
+    "ref": {
+        "password": "ref",
+        "high_score": 0
+    },
+    "ricky": {
+        "password": "ricky2",
+        "high_score": 0
+    }
+}

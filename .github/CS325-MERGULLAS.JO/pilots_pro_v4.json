@@ -1,0 +1,18 @@
+{
+    "REF": {
+        "password": "ref",
+        "high_score": 0
+    },
+    "REG": {
+        "password": "reg",
+        "high_score": 300
+    },
+    "BE": {
+        "password": "be",
+        "high_score": 0
+    },
+    "BEG": {
+        "password": "beg",
+        "high_score": 800
+    }
+}
